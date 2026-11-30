@@ -12,8 +12,5 @@ import pymupdf,sys,re
 
 doc = pymupdf.open(sys.argv[1])
 
-i = 0
-
 for page in doc:
-    text = re.sub(r"[ \t]+\n", "\n", page.get_text())
-    print(text)
+    print(re.sub(r"[ \t]+\n", "\n", page.get_text()))
